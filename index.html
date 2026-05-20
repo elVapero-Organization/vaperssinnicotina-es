@@ -22,102 +22,91 @@
             "@context": "https://schema.org",
             "@graph": [
                 {
-                    "@type": "OnlineStore",
-                    "@id": "https://www.elvapero.es/#organization",
-                    "name": "elvapero.es",
-                    "url": "https://www.elvapero.es/",
-                    "logo": "https://www.elvapero.es/favicon-96x96.png",
+                    "@type": "Organization",
+                    "@id": "https://vaperssinnicotina.es/#organization",
+                    "name": "Vapers Desechables Sin Nicotina",
+                    "url": "https://vaperssinnicotina.es/",
+                    "logo": "https://vaperssinnicotina.es/favicon-96x96.png",
+                    "image": "https://vaperssinnicotina.es/favicon-96x96.png",
                     "email": "info@elvapero.es",
-                    "telephone": "+34 663 167 736",
-                    "contactPoint": [
-                        {
-                            "@type": "ContactPoint",
-                            "contactType": "customer support",
-                            "email": "info@elvapero.es",
-                            "telephone": "+34 663 167 736",
-                            "availableLanguage": [
-                                "es"
-                            ],
-                            "areaServed": "ES"
-                        }
-                    ],
-                    "areaServed": "ES",
-                    "availableLanguage": [
-                        "es"
-                    ]
+                    "telephone": "+34 663 167 736"
                 },
                 {
                     "@type": "WebSite",
-                    "@id": "https://www.elvapero.es/#website",
-                    "name": "elvapero.es",
-                    "url": "https://www.elvapero.es/",
-                    "inLanguage": "es"
+                    "@id": "https://vaperssinnicotina.es/#website",
+                    "url": "https://vaperssinnicotina.es/",
+                    "name": "Vapers Desechables Sin Nicotina",
+                    "publisher": {
+                        "@id": "https://vaperssinnicotina.es/#organization"
+                    },
+                    "inLanguage": "es-ES"
                 },
                 {
                     "@type": "BreadcrumbList",
-                    "@id": "https://www.elvapero.es/#breadcrumb",
+                    "@id": "https://vaperssinnicotina.es/#breadcrumb",
                     "itemListElement": [
                         {
                             "@type": "ListItem",
                             "position": 1,
-                            "name": "Pagina Principal",
-                            "item": "https://www.elvapero.es/"
+                            "name": "Inicio",
+                            "item": "https://vaperssinnicotina.es/"
                         }
                     ]
                 },
                 {
                     "@type": "CollectionPage",
-                    "@id": "https://www.elvapero.es/#collection-page",
-                    "name": "Vapers Desechables Sin Nicotina",
-                    "url": "https://www.elvapero.es/",
+                    "@id": "https://vaperssinnicotina.es/#collection-page",
+                    "url": "https://vaperssinnicotina.es/",
+                    "name": "Vapers Desechables Sin Nicotina | Muchas caladas y sabores vaper",
                     "description": "Vapers desechables sin nicotina con muchas caladas y sabores vaper intensos. Compra cigarrillos electronicos desechables premium, puff largos y envio rapido en Espana.",
-                    "inLanguage": "es",
+                    "inLanguage": "es-ES",
                     "isPartOf": {
-                        "@id": "https://www.elvapero.es/#website"
-                    },
-                    "about": {
-                        "@id": "https://www.elvapero.es/#organization"
+                        "@id": "https://vaperssinnicotina.es/#website"
                     },
                     "breadcrumb": {
-                        "@id": "https://www.elvapero.es/#breadcrumb"
+                        "@id": "https://vaperssinnicotina.es/#breadcrumb"
                     },
                     "mainEntity": {
-                        "@type": "ItemList",
-                        "name": "Productos destacados sin nicotina",
-                        "numberOfItems": 3,
-                        "itemListElement": [
-                            {
-                                "@type": "ListItem",
-                                "position": 1,
-                                "url": "https://elvapero.es/products/hayati-pro-max-4k-caladas-4000",
-                                "item": {
-                                    "@type": "Product",
-                                    "name": "Hayati Pro Max 4K",
-                                    "image": "https://www.elvapero.es/images/Hayati-Pro-Max-4K-Espana-Vaper-Desechable-Atomic-Fireballs-4000-Caladas.png"
-                                }
-                            },
-                            {
-                                "@type": "ListItem",
-                                "position": 2,
-                                "url": "https://elvapero.es/products/hayati-pro-ultra-0-15k-caladas-15000",
-                                "item": {
-                                    "@type": "Product",
-                                    "name": "Hayati Pro Ultra 15K",
-                                    "image": "https://www.elvapero.es/images/Hayati-Pro-Ultra-15K-Espana-Vaper-Desechable-Apple-Mojito-0-Nicotina-15000-Caladas.png"
-                                }
-                            },
-                            {
-                                "@type": "ListItem",
-                                "position": 3,
-                                "url": "https://elvapero.es/products/maxi-puff-klip-18k-caladas-18000",
-                                "item": {
-                                    "@type": "Product",
-                                    "name": "Maxi Puff Klip 18K",
-                                    "image": "https://www.elvapero.es/images/Maxi-Puff-Klip-18K-Espana-Vaper-Desechable-Vanilla-Classic-18000-Caladas.png"
-                                }
-                            }
-                        ]
+                        "@id": "https://vaperssinnicotina.es/#itemlist"
                     }
+                },
+                {
+                    "@type": "ItemList",
+                    "@id": "https://vaperssinnicotina.es/#itemlist",
+                    "name": "Productos destacados sin nicotina",
+                    "numberOfItems": 3,
+                    "itemListElement": [
+                        {
+                            "@type": "ListItem",
+                            "position": 1,
+                            "item": {
+                                "@type": "Thing",
+                                "name": "Hayati Pro Max 4K",
+                                "url": "https://elvapero.es/products/hayati-pro-max-4k-caladas-4000",
+                                "image": "https://www.elvapero.es/images/Hayati-Pro-Max-4K-Espana-Vaper-Desechable-Atomic-Fireballs-4000-Caladas.png"
+                            }
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 2,
+                            "item": {
+                                "@type": "Thing",
+                                "name": "Hayati Pro Ultra 15K",
+                                "url": "https://elvapero.es/products/hayati-pro-ultra-0-15k-caladas-15000",
+                                "image": "https://www.elvapero.es/images/Hayati-Pro-Ultra-15K-Espana-Vaper-Desechable-Apple-Mojito-0-Nicotina-15000-Caladas.png"
+                            }
+                        },
+                        {
+                            "@type": "ListItem",
+                            "position": 3,
+                            "item": {
+                                "@type": "Thing",
+                                "name": "Maxi Puff Klip 18K",
+                                "url": "https://elvapero.es/products/maxi-puff-klip-18k-caladas-18000",
+                                "image": "https://www.elvapero.es/images/Maxi-Puff-Klip-18K-Espana-Vaper-Desechable-Vanilla-Classic-18000-Caladas.png"
+                            }
+                        }
+                    ]
                 }
             ]
         }
