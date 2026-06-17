@@ -38,22 +38,22 @@ const heroProductBtn = document.getElementById('heroProductBtn');
 let currentSlide = 0;
 const totalSlides = 3;
 
-// Datos de productos para el slider (vapers desechables)
+// Datos de productos para el slider
 const products = [
     {
         title: 'Hayati Pro Ultra - 15000 caladas',
-        description: 'Vaper desechable bestseller con muchas caladas y sabores vaper intensos.',
+        description: 'Formato sin nicotina con sabor Apple Mojito.',
         image: 'images/Hayati-Pro-Ultra-15K-Espana-Vaper-Desechable-Apple-Mojito-0-Nicotina-15000-Caladas.png',
-        alt: 'Cigarrillo electrónico desechable 15K caladas',
+        alt: 'Hayati Pro Ultra 15K Apple Mojito 0 Nicotina',
         puffs: '15K',
         puffsText: 'Caladas',
         url: 'https://elvapero.es/products/hayati-pro-ultra-0-15k-caladas-15000'
     },
     {
         title: 'Hayati Pro Max - 4000 caladas',
-        description: 'Vaper desechable compacto con sabores vaper ricos.',
+        description: 'Formato compacto con sabor Atomic Fireballs.',
         image: 'images/Hayati-Pro-Max-4K-Espana-Vaper-Desechable-Atomic-Fireballs-4000-Caladas.png',
-        alt: 'Cigarrillo electrónico desechable 4000 caladas',
+        alt: 'Hayati Pro Max 4K Atomic Fireballs',
         puffs: '4K',
         puffsText: 'Caladas',
         url: 'https://elvapero.es/products/hayati-pro-max-4k-caladas-4000'
@@ -61,9 +61,9 @@ const products = [
 
     {
         title: 'Maxi Puff Klip - 18000 caladas',
-        description: 'Cigarrillo electrónico desechable con diseño innovador y puff muy largos.',
+        description: 'Formato de larga duración con sabor Vanilla Classic.',
         image: 'images/Maxi-Puff-Klip-18K-Espana-Vaper-Desechable-Vanilla-Classic-18000-Caladas.png',
-        alt: 'Cigarrillos electrónicos desechables 18K',
+        alt: 'Maxi Puff Klip 18K Vanilla Classic',
         puffs: '18K',
         puffsText: 'Caladas',
         url: 'https://elvapero.es/products/maxi-puff-klip-18k-caladas-18000'
